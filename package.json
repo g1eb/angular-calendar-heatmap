@@ -17,14 +17,14 @@
     "build": "gulp build"
   },
   "dependencies": {
-    "angular": "^1.4.8",
-    "d3": "^3.5.16",
-    "moment": "^2.13.0"
+    "angular": "^1.8.3",
+    "d3": "^3.5.17",
+    "moment": "^2.31.0"
   },
   "devDependencies": {
-    "gulp": "^4.0.2",
-    "gulp-concat": "^2.6.0",
-    "gulp-cssnano": "^2.1.2",
+    "gulp": "^5.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
     "gulp-uglify": "^3.0.2"
   },
   "keywords": [
