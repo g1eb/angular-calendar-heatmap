@@ -10,22 +10,22 @@ Based on [Calendar View](https://bl.ocks.org/mbostock/4063318) by [Mike Bostock]
 Aaand [D3.js Calendar Heatmap](https://github.com/DKirwan/calendar-heatmap) by [Darragh Kirwan](https://github.com/DKirwan)
 
 ## Demo
-Click <a href="https://rawgit.com/g1eb/angular-calendar-heatmap/master/" target="_blank">here</a> for a live demo.
+Click <a href="https://g1eb.github.io/angular-calendar-heatmap/" target="_blank">here</a> for a live demo.
 
 ### Global overview
-[![Angular directive for d3.js calendar heatmap chart - global overview](https://raw.githubusercontent.com/g1eb/angular-calendar-heatmap/master/images/screenshot_global_overview.png)](https://rawgit.com/g1eb/angular-calendar-heatmap/master/)
+[![Angular directive for d3.js calendar heatmap chart - global overview](images/screenshot_global_overview.png)](https://g1eb.github.io/angular-calendar-heatmap/)
 
 ### Year overview
-[![Angular directive for d3.js calendar heatmap chart - year overview](https://raw.githubusercontent.com/g1eb/angular-calendar-heatmap/master/images/screenshot_year_overview.png)](https://rawgit.com/g1eb/angular-calendar-heatmap/master/)
+[![Angular directive for d3.js calendar heatmap chart - year overview](images/screenshot_year_overview.png)](https://g1eb.github.io/angular-calendar-heatmap/)
 
 ### Month overview
-[![Angular directive for d3.js calendar heatmap chart - month overview](https://raw.githubusercontent.com/g1eb/angular-calendar-heatmap/master/images/screenshot_month_overview.png)](https://rawgit.com/g1eb/angular-calendar-heatmap/master/)
+[![Angular directive for d3.js calendar heatmap chart - month overview](images/screenshot_month_overview.png)](https://g1eb.github.io/angular-calendar-heatmap/)
 
 ### Week overview
-[![Angular directive for d3.js calendar heatmap chart - week overview](https://raw.githubusercontent.com/g1eb/angular-calendar-heatmap/master/images/screenshot_week_overview.png)](https://rawgit.com/g1eb/angular-calendar-heatmap/master/)
+[![Angular directive for d3.js calendar heatmap chart - week overview](images/screenshot_week_overview.png)](https://g1eb.github.io/angular-calendar-heatmap/)
 
 ### Day overview
-[![Angular directive for d3.js calendar heatmap chart - day overview](https://raw.githubusercontent.com/g1eb/angular-calendar-heatmap/master/images/screenshot_day_overview.png)](https://rawgit.com/g1eb/angular-calendar-heatmap/master/)
+[![Angular directive for d3.js calendar heatmap chart - day overview](images/screenshot_day_overview.png)](https://g1eb.github.io/angular-calendar-heatmap/)
 
 ## Installation
 
@@ -119,7 +119,7 @@ var data = [{
 }]
 ```
 
-See [index.html](https://github.com/g1eb/angular-calendar-heatmap/blob/master/index.html) for an example implementation with random data or click <a href="https://rawgit.com/g1eb/angular-calendar-heatmap/master/" target="_blank">here</a> for a live demo.
+See [index.html](index.html) for an example implementation with random data or click <a href="https://g1eb.github.io/angular-calendar-heatmap/" target="_blank">here</a> for a live demo.
 
 ## Angular2 component
 
